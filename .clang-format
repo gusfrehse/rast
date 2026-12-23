@@ -1,0 +1,32 @@
+BasedOnStyle: Google
+IndentWidth: 2
+ColumnLimit: 80
+AllowShortFunctionsOnASingleLine: Empty
+BreakBeforeBraces: Attach
+AlwaysBreakTemplateDeclarations: Yes
+BinPackParameters: false
+AlignArrayOfStructures: Right
+AlignAfterOpenBracket: true
+
+Cpp11BracedListStyle: Block
+SpaceBeforeCpp11BracedList: true
+
+BreakAfterOpenBracketBracedList: true
+BreakBeforeCloseBracketBracedList: true
+
+BreakAfterOpenBracketFunction: true
+BreakBeforeCloseBracketFunction: true
+
+BreakAfterOpenBracketIf: true
+BreakBeforeCloseBracketIf: true
+
+BreakAfterOpenBracketLoop: true
+BreakBeforeCloseBracketLoop: true
+
+BreakAfterOpenBracketSwitch: true
+BreakBeforeCloseBracketSwitch: true
+
+BinPackArguments: false
+AllowAllArgumentsOnNextLine: false
+
+SortIncludes: false
