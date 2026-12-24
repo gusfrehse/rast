@@ -9,6 +9,8 @@
 #include <X11/Xutil.h>
 #include <X11/extensions/XShm.h>
 
+#include "obj.h"
+
 #define WIDTH 800
 #define HEIGHT 600
 
